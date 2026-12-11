@@ -7,7 +7,7 @@ Point it at a folder and it plays everything back to back, songs and videos mixe
 
 ## Download
 
-**[Download Play Media for Windows](https://github.com/CoresCode/play-media/releases/latest)** (`PlayMedia-Setup-1.0.0.exe`, 94 MB)
+**[Download Play Media for Windows](https://github.com/CoresCode/play-media/releases/latest)** (`PlayMedia-Setup-1.0.1.exe`, 94 MB)
 
 - Windows 10 or 11, 64-bit. Installs for your user only, no admin rights needed.
 - Windows may show *"Windows protected your PC"* because the installer isn't code-signed. Click **More info → Run anyway**.
@@ -119,3 +119,8 @@ Most players are built for a single file or a curated library. Play Media is bui
 ## About the screenshots
 
 All media in the screenshots is generated demo content (fractals, cellular automata, gradients and test tones) with made-up track names.
+
+## License
+
+Play Media is released under the [MIT License](LICENSE). It is free to use, share and redistribute.
+The installer also includes Electron and Chromium, which come with their own open-source licenses (`LICENSE` and `LICENSES.chromium.html` in the install folder).
